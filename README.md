@@ -1,7 +1,11 @@
 # Tarkov SPT 一鍵伺服器設定工具
 
+**繁體中文** ｜ [English](README_en.md)
+
 給《逃離塔科夫》單機版（SPT，SPT-AKI）玩家使用的一鍵伺服器設定與連線管理工具。
 用簡單的圖形介面，幫你快速完成伺服器啟動、連線設定、模組管理與多人連機，免去手動改設定檔的麻煩。
+
+![儀表板](images/dashboard.png)
 
 ---
 
@@ -23,6 +27,36 @@
 3. 或將下載的 exe 所在資料夾加入「排除項目」。
 
 如果不放心，可自行用線上掃描服務（例如 VirusTotal）檢查後再執行。
+
+---
+
+## 畫面預覽
+
+**連線設定**：選單機／當主機／加入朋友，一鍵填入 IP、開放防火牆。
+
+![連線設定](images/network.png)
+
+**MOD 庫**：掃描整合包內的模組，一鍵安裝、可完整還原。
+
+![MOD 庫](images/library.png)
+
+---
+
+## 圖文教學（PDF）
+
+下載前可先看教學（點語言即可在 GitHub 直接預覽；工具內「說明」分頁也能開啟）：
+
+- **新手上手教學**：
+  [繁體中文](guides/Tarkov_SPT_Tool_新手上手教學_zh-TW.pdf) ｜
+  [English](guides/Tarkov_SPT_Tool_新手上手教學_en.pdf) ｜
+  [日本語](guides/Tarkov_SPT_Tool_新手上手教學_ja.pdf) ｜
+  [한국어](guides/Tarkov_SPT_Tool_新手上手教學_ko.pdf) ｜
+  [Русский](guides/Tarkov_SPT_Tool_新手上手教學_ru.pdf) ｜
+  [Українська](guides/Tarkov_SPT_Tool_新手上手教學_uk.pdf) ｜
+  [简体中文](guides/Tarkov_SPT_Tool_新手上手教學_zh-CN.pdf)
+- **完整使用說明書**：
+  [繁體中文](guides/Tarkov_SPT_Tool_使用說明書_zh-TW.pdf) ｜
+  [English](guides/Tarkov_SPT_Tool_使用說明書_en.pdf)
 
 ---
 
