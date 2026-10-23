@@ -11,7 +11,26 @@ A simple GUI handles starting/stopping the server, connection setup, mod managem
 
 ## Download
 
-Grab the latest `Tarkov_SPT_Tool_v*.exe` from the **[Releases](../../releases)** page. No installation — just double-click to run.
+First check which SPT version you play, then download the matching tool:
+
+| Your SPT version | Tool version to use | Status |
+|---|---|---|
+| SPT 4.1.x | **v2.x** (e.g. `Tarkov_SPT_Tool_v2.0.1.exe`) | Actively updated |
+| SPT 4.0.13 | **v1.0.137** | Final version, no more updates |
+
+Both are on the **[Releases](../../releases)** page.
+
+> **The release marked "Latest" is v1.0.137 — this is intentional.**
+> It keeps the tool's "Check for updates" from telling SPT 4.0.13 players to upgrade to v2.x, which only supports 4.1.
+> **If you play SPT 4.1, don't just click Latest** — find a version starting with `v2.` in the Releases list.
+> Once you are on v2.x, its "Check for updates" only offers newer v2.x versions.
+
+Not sure which SPT you have? If your game folder contains an `SPT_Runtime` folder it is 4.1; otherwise it is 4.0. The SPT launcher also shows the version number.
+
+If you keep both a 4.0 and a 4.1 game install: put v1.0.137 and v2.x in **separate folders** and don't run them at the same time.
+The tool keeps its settings and backups in the `ToolData` folder next to the exe; sharing one folder makes them interfere with each other.
+
+No installation — just double-click to run.
 
 ---
 
