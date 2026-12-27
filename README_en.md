@@ -15,20 +15,25 @@ First check which SPT version you play, then download the matching tool:
 
 | Your SPT version | Tool version to use | Status |
 |---|---|---|
-| SPT 4.1.x | **v2.x** (e.g. `Tarkov_SPT_Tool_v2.0.1.exe`) | Actively updated |
+| SPT 5.0.x | **v3.x** (e.g. `Tarkov_SPT_Tool_v3.0.0.exe`) | Actively updated |
+| SPT 4.1.x | **v2.x** (e.g. `Tarkov_SPT_Tool_v2.0.26.exe`) | Bug fixes only, no new features |
 | SPT 4.0.13 | **v1.0.137** | Final version, no more updates |
 
-Both are on the **[Releases](../../releases)** page.
+All of them are on the **[Releases](../../releases)** page.
 
 > **The release marked "Latest" is v1.0.137 — this is intentional.**
-> It keeps the tool's "Check for updates" from telling SPT 4.0.13 players to upgrade to v2.x, which only supports 4.1.
-> **If you play SPT 4.1, don't just click Latest** — find a version starting with `v2.` in the Releases list.
-> Once you are on v2.x, its "Check for updates" only offers newer v2.x versions.
+> It keeps the tool's "Check for updates" from telling SPT 4.0.13 players to upgrade to a version that doesn't support 4.0.
+> **If you play SPT 5.0 or 4.1, don't just click Latest** — in the Releases list, pick a version starting with `v3.` for 5.0 or `v2.` for 4.1.
+> "Check for updates" only offers newer versions of the same series (v2.x offers v2.x, v3.x offers v3.x).
 
-Not sure which SPT you have? If your game folder contains an `SPT_Runtime` folder it is 4.1; otherwise it is 4.0. The SPT launcher also shows the version number.
+Not sure which SPT you have? Look inside your game folder (the SPT launcher also shows the version number):
 
-If you keep both a 4.0 and a 4.1 game install: put v1.0.137 and v2.x in **separate folders** and don't run them at the same time.
-The tool keeps its settings and backups in the `ToolData` folder next to the exe; sharing one folder makes them interfere with each other.
+- No `SPT_Runtime` folder: 4.0
+- `SPT_Runtime`, but no `GameAssembly.dll`: 4.1
+- Both `SPT_Runtime` and `GameAssembly.dll`: 5.0
+
+If you keep more than one game version installed: put each tool series in its **own folder**, and don't run v1.0.137 and v2.x at the same time.
+v1.x and v2.x both keep their settings and backups in the `ToolData` folder next to the exe, so sharing one folder makes them interfere with each other (v3.x uses its own `ToolData5`).
 
 No installation — just double-click to run.
 
